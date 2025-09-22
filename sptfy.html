@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sptfy.com</title>
+    <meta name="keywords" content="Spotify, Music, Streaming, Songs, Playlists">
+    <style>
+        body {
+            background: #121212;
+            color: #fff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 0 20px 0;
+        }
+        .h2-square {
+            background: #232323;
+            color: #1db954;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+        }
+        .h1-box {
+            background: #1db954;
+            color: #fff;
+            padding: 20px 40px;
+            border-radius: 20px;
+            font-size: 2.2rem;
+            font-weight: bold;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+        }
+        .singer-section {
+            margin: 40px 0 0 0;
+            padding: 0 40px;
+        }
+        .singer-title {
+            font-size: 1.5rem;
+            color: #1db954;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .songs-row {
+            display: flex;
+            gap: 32px;
+            overflow-x: auto;
+            padding-bottom: 20px;
+        }
+        .song-card {
+            background: #232323;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            width: 160px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 16px 12px 12px 12px;
+            text-decoration: none;
+        }
+        .song-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 10px;
+        }
+        .song-name {
+            background: #1db954;
+            color: #fff;
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-size: 1rem;
+            text-align: center;
+            margin-top: 4px;
+            width: 100%;
+        }
+        ::-webkit-scrollbar {
+            height: 8px;
+            background: #232323;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1db954;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="h2-square">Spotify</div>
+        <div class="h1-box">Listen to your favourite song</div>
+    </div>
+
+    <!-- Karan Aujla Section -->
+    <div class="singer-section">
+        <div class="singer-title">Karan Aujla</div>
+        <div class="songs-row">
+            <a href="/7.7.html" class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d00001e023dc5639cb321a69b721bed92" alt="7.7 Magnitude" class="song-img">
+                <div class="song-name">7.7 Magnitude</div>
+            </a>
+            <a href="/daytona.html" class="song-card">
+                <img src="https://i.scdn.co/image/ab67616d00001e023dc5639cb321a69b721bed92" alt="Daytona" class="song-img">
+                <div class="song-name">Daytona</div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Talwinder Section -->
+    <div class="singer-section">
+        <div class="singer-title">Talwinder</div>
+        <div class="songs-row">
+            <a href="/gallan 4.html" class="song-card">
+                <img src="https://lq.djjohal.com/covers/733636/Gallan%204.jpg" alt="Gallan 4" class="song-img">
+                <div class="song-name">Gallan 4</div>
+            </a>
+            <a href="/nasha.html" class="song-card">
+                <img src="https://cover.mr-punjab.com/artwork/54856.webp" alt="Nasha" class="song-img">
+                <div class="song-name">Nasha</div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Arijit Singh Section -->
+    <div class="singer-section">
+        <div class="singer-title">Arijit Singh</div>
+        <div class="songs-row">
+            <a href="/TUJHE.html" class="song-card">
+                <img src="https://pagalnew.com/coverimages/Tujhe-Kitna-Chahne-Lage-Kabir-Singh-500-500.jpg" alt="Tujhe Kitna Chahne Lage" class="song-img">
+                <div class="song-name">Tujhe Kitna Chahne Lage</div>
+            </a>
+            <a href="/dhun.html" class="song-card">
+                <img src="https://pagalnew.com/coverimages/dhun-saiyaara-500-500.jpg" alt="Dhun" class="song-img">
+                <div class="song-name">Dhun</div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

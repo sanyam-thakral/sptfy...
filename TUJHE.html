@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tujhe Kitna Chahne Lage</title>
+  <style>
+    body {
+      background: #121212;
+      color: #fff;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .song-img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+    .play-btn {
+      background: #1db954;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .play-btn:hover {
+      background: #17a74a;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://pagalnew.com/coverimages/Tujhe-Kitna-Chahne-Lage-Kabir-Singh-500-500.jpg" 
+       alt="Tujhe Kitna Chahne Lage" class="song-img">
+       <h2>Tujhe Kitna Chahne Lage - By Arijit Singh</h2>
+
+  <button class="play-btn" onclick="playSong()">▶ Play Song</button>
+
+  <audio id="audioPlayer" src="/songs/Tujhe Kitna Chahne Lage Kabir Singh 320 Kbps.mp3"></audio>
+
+  <script>
+    function playSong() {
+      const audio = document.getElementById('audioPlayer');
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
